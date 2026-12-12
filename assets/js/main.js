@@ -1,4 +1,4 @@
-/* Au Sud du Maroc — interactions (sans dépendance) */
+/* Au Sud du Maroc : interactions (sans dépendance) */
 (function () {
   "use strict";
   document.documentElement.classList.remove("no-js");
@@ -66,9 +66,9 @@
     if (isOpen) { text = "Ouvert en ce moment"; }
     else if (openDay && now.minutes < 12 * 60) { text = "Ouvre aujourd'hui à 12h"; }
     else if (openDay && now.minutes >= 14 * 60 && now.minutes < 19 * 60) { text = "Réouverture ce soir à 19h"; }
-    else if (now.day === 1) { text = "Fermé le lundi · demain dès 12h"; }
-    else if (now.day === 0) { text = "Fermé · réouverture mardi 12h"; }
-    else { text = "Fermé · demain dès 12h"; }
+    else if (now.day === 1) { text = "Fermé le lundi, ouvert demain dès 12h"; }
+    else if (now.day === 0) { text = "Fermé, réouverture mardi à 12h"; }
+    else { text = "Fermé, ouvert demain dès 12h"; }
     dot.classList.add(isOpen ? "is-open" : "is-closed");
     label.textContent = text;
   }
@@ -131,6 +131,39 @@
     }, { rootMargin: "-35% 0px -60% 0px" });
     Object.keys(byId).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
   }
+
+  /* ---------- Google Maps : chargé seulement après consentement ---------- */
+  var CONSENT_KEY = "consent-google-maps";
+  var mapBox = document.querySelector("[data-map]");
+  function hasMapConsent() {
+    try { return localStorage.getItem(CONSENT_KEY) === "oui"; } catch (e) { return false; }
+  }
+  function loadMap() {
+    if (!mapBox) return;
+    var iframe = document.createElement("iframe");
+    iframe.title = "Plan d'accès au restaurant Au Sud du Maroc";
+    iframe.src = mapBox.getAttribute("data-map-src");
+    iframe.loading = "lazy";
+    iframe.referrerPolicy = "no-referrer-when-downgrade";
+    mapBox.replaceWith(iframe);
+    mapBox = null;
+  }
+  if (mapBox) {
+    if (hasMapConsent()) loadMap();
+    var accept = mapBox && mapBox.querySelector("[data-map-accept]");
+    if (accept) accept.addEventListener("click", function () {
+      try { localStorage.setItem(CONSENT_KEY, "oui"); } catch (e) {}
+      loadMap();
+    });
+  }
+  document.querySelectorAll("[data-map-revoke]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var had = hasMapConsent();
+      try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
+      if (had && document.querySelector("iframe[src*='google.com/maps']")) { window.location.reload(); return; }
+      btn.textContent = had ? "Consentement Google Maps retiré" : "Aucun cookie Google Maps accepté";
+    });
+  });
 
   /* ---------- Année ---------- */
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });

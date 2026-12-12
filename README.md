@@ -1,4 +1,4 @@
-# Au Sud du Maroc — site vitrine
+# Au Sud du Maroc : site vitrine
 
 Refonte du site du restaurant marocain **Au Sud du Maroc** (65 avenue du Général de Gaulle, 77330 Ozoir-la-Ferrière).
 
@@ -30,3 +30,9 @@ Chaque `git push` sur `main` redéploie automatiquement.
 ## Crédits photos
 
 Photos du restaurant : Au Sud du Maroc. Photos d'illustration des catégories : [Unsplash](https://unsplash.com) (licence Unsplash).
+
+## Polices et cookies
+
+Les polices (Cormorant Garamond, Great Vibes, Karla, licence SIL Open Font License) sont hébergées dans `assets/fonts/` : aucune requête vers Google Fonts.
+
+Le plan Google Maps n'est chargé qu'après un clic sur « J'accepte les cookies Google Maps ». Le choix est gardé dans le `localStorage` du navigateur et peut être retiré par le lien « Cookies Google Maps » en bas de page.
