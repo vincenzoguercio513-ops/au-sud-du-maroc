@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Au Sud du Maroc, restaurant marocain à Ozoir-la-Ferrière</title>
   <meta name="description" content="Restaurant marocain face à l'église d'Ozoir-la-Ferrière. Couscous, tajines, grillades et pâtisseries faits maison. Trois salles, 80 couverts, 10 % de remise à emporter. Réservation au 01 60 02 93 19.">
-  <meta name="theme-color" content="#fbf9f4">
+  <meta name="theme-color" content="#12697a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="restaurant">
   <meta property="og:title" content="Au Sud du Maroc, restaurant marocain à Ozoir-la-Ferrière">
   <meta property="og:description" content="Couscous, tajines et grillades faits maison, face à l'église d'Ozoir-la-Ferrière.">
   <meta property="og:image" content="assets/img/maison-tajine-pruneaux.webp">
   <meta property="og:locale" content="fr_FR">
-  <link rel="preload" href="assets/fonts/amiri-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/readex-pro-300-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script type="application/ld+json">
@@ -51,13 +51,13 @@
           <li><a href="#venir">Venir</a></li>
         </ul>
         <div class="nav-mobile">
-          <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver au 01 60 02 93 19</a>
-          <a class="btn btn-ligne" href="carte.html">Voir la carte</a>
+          <a class="btn btn-blanc" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver au 01 60 02 93 19</a>
+          <a class="btn btn-ligne-clair" href="carte.html">Voir la carte</a>
         </div>
       </nav>
       <div class="header-actions">
         <a class="header-tel" href="tel:+33160029319" aria-label="Appeler le restaurant au 01 60 02 93 19"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg><span>01 60 02 93 19</span></a>
-        <a class="btn btn-rouge" href="carte.html">La carte</a>
+        <a class="btn btn-blanc" href="carte.html">La carte</a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>
           <svg class="i-open" aria-hidden="true"><use href="assets/icons.svg#u-burger"/></svg>
           <svg class="i-close" aria-hidden="true"><use href="assets/icons.svg#u-close"/></svg>
@@ -69,114 +69,131 @@
 
   <main id="contenu">
     <section class="ouverture" aria-labelledby="titre">
-      <div class="wrap ouverture-grid">
-        <div>
-          <p class="ouverture-lieu"><svg aria-hidden="true"><use href="assets/icons.svg#u-pin"/></svg>Face à l'église d'Ozoir-la-Ferrière</p>
-          <h1 id="titre">Couscous, tajines et grillades, <em>faits maison</em></h1>
-          <p class="lede">Une cuisine marocaine généreuse, servie dans trois salons de zellige et de plâtre sculpté. Sur place, à emporter avec 10 % de remise, ou pour vos réceptions.</p>
-          <div class="actions">
-            <a class="btn btn-rouge" href="carte.html"><svg aria-hidden="true"><use href="assets/icons.svg#u-menu-book"/></svg>Voir la carte</a>
-            <a class="btn btn-ligne" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver une table</a>
-          </div>
-          <p class="statut" data-open-status><span class="dot" aria-hidden="true"></span><span data-open-label>Ouvert du mardi au dimanche, midi et soir</span></p>
+      <div class="illus il-1" aria-hidden="true"><svg><use href="assets/icons.svg#i-lantern"/></svg></div>
+      <div class="illus il-2" aria-hidden="true"><svg><use href="assets/icons.svg#i-teapot"/></svg></div>
+      <p class="sticker st-1">Fait<br>maison</p>
+      <p class="sticker zellige st-2">-10 %<small>à emporter</small></p>
+      <div class="wrap">
+        <p class="ouverture-lieu"><svg aria-hidden="true"><use href="assets/icons.svg#u-pin"/></svg>Face à l'église d'Ozoir-la-Ferrière</p>
+        <h1 id="titre"><span class="l1">Le Maroc</span><br><span class="l2">à votre table</span></h1>
+        <p class="lede">Couscous, tajines et grillades faits maison, servis dans trois salons de zellige et de plâtre sculpté. Sur place, à emporter ou pour vos réceptions.</p>
+        <div class="actions">
+          <a class="btn btn-rouge" href="carte.html"><svg aria-hidden="true"><use href="assets/icons.svg#u-menu-book"/></svg>Voir la carte</a>
+          <a class="btn btn-ligne" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver une table</a>
         </div>
-        <div class="ouverture-photos">
-          <figure class="grande"><img src="assets/img/maison-tajine-pruneaux.webp" width="1024" height="768" alt="Tajine d'agneau aux pruneaux, amandes et sésame servi au restaurant" fetchpriority="high"></figure>
-          <figure class="petite"><img src="assets/img/maison-salade-oranges.webp" width="1024" height="768" alt="Salade d'oranges à la cannelle"></figure>
-          <figure class="petite"><img src="assets/img/maison-patisseries.webp" width="1024" height="768" alt="Pâtisseries orientales de la maison"></figure>
+        <p class="statut" data-open-status><span class="dot" aria-hidden="true"></span><span data-open-label>Ouvert du mardi au dimanche, midi et soir</span></p>
+      </div>
+    </section>
+
+    <div class="bandeaux" aria-hidden="true">
+      <div class="bandeau b1"><div class="bandeau-track"><span>Fait maison</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Produits frais</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Sur place</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>À emporter</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Traiteur</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Réceptions</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Ozoir-la-Ferrière</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Fait maison</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Produits frais</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Sur place</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>À emporter</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Traiteur</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Réceptions</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Ozoir-la-Ferrière</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg></div></div>
+      <div class="bandeau b2"><div class="bandeau-track"><span>Couscous</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Tajines</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Grillades</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Pastillas</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Briks</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Thé à la menthe</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Pâtisseries</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Couscous</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Tajines</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Grillades</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Pastillas</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Briks</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Thé à la menthe</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg><span>Pâtisseries</span><svg aria-hidden="true"><use href="assets/icons.svg#u-etoile"/></svg></div></div>
+    </div>
+
+    <section class="section" id="incontournables" aria-labelledby="titre-carte">
+      <div class="wrap">
+        <div class="section-tete centre reveal">
+          <h2 id="titre-carte">Nos incontournables</h2>
+          <p>Ce que l'on vient manger ici. La carte compte aussi des briks, des pastillas, une douzaine de tajines et des vins du Maroc.</p>
+        </div>
+        <ul class="plats">
+          <li class="plat"><h3>Couscous royal</h3><img src="assets/img/maison-couscous-tajine.webp" width="566" height="291" alt="" loading="lazy"><p>Agneau, brochette, merguez et poulet</p><span class="prix">21 €</span></li>
+          <li class="plat"><h3>Tajine aux pruneaux</h3><img src="assets/img/maison-tajine-pruneaux.webp" width="1024" height="768" alt="" loading="lazy"><p>Agneau, pruneaux et amandes</p><span class="prix">18 €</span></li>
+          <li class="plat"><h3>Grillades du chef</h3><img src="assets/img/brochettes.webp" width="1000" height="1333" alt="" loading="lazy"><p>Brochettes poulet et agneau, merguez</p><span class="prix">20 €</span></li>
+          <li class="plat"><h3>Tajine poulet</h3><img src="assets/img/maison-tajine-poulet.webp" width="700" height="420" alt="" loading="lazy"><p>Olives, citron, oignons</p><span class="prix">16 €</span></li>
+          <li class="plat"><h3>Couscous méchoui</h3><img src="assets/img/couscous.webp" width="1000" height="563" alt="" loading="lazy"><p>Épaule d'agneau grillée au four</p><span class="prix">24 €</span></li>
+          <li class="plat"><h3>Méchouïa</h3><img src="assets/img/maison-mechouia.webp" width="1024" height="768" alt="" loading="lazy"><p>Poivrons, tomates, ail</p><span class="prix">6 €</span></li>
+          <li class="plat"><h3>Salade d'oranges</h3><img src="assets/img/maison-salade-oranges.webp" width="1024" height="768" alt="" loading="lazy"><p>Cannelle et fleur d'oranger</p><span class="prix">7 €</span></li>
+          <li class="plat"><h3>Thé à la menthe</h3><img src="assets/img/the-menthe.webp" width="1000" height="1333" alt="" loading="lazy"><p>Menthe fraîche, servi à la marocaine</p><span class="prix">2,50 €</span></li>
+        </ul>
+        <div class="plats-pied">
+          <p>Menu enfant à 10 € pour les moins de 10 ans.</p>
+          <a class="btn btn-rouge" href="carte.html"><svg aria-hidden="true"><use href="assets/icons.svg#u-menu-book"/></svg>Toute la carte</a>
+          <a class="btn btn-ligne" href="assets/carte-au-sud-du-maroc.pdf" download><svg aria-hidden="true"><use href="assets/icons.svg#u-download"/></svg>Carte en PDF</a>
         </div>
       </div>
     </section>
 
-    <div class="zellige-band" aria-hidden="true"></div>
-
-    <section class="section maison" id="maison" aria-labelledby="titre-maison">
+    <section class="section" id="maison" aria-labelledby="titre-maison">
       <div class="wrap">
-        <div class="section-tete reveal">
-          <h2 id="titre-maison">Trois salons, 80 couverts</h2>
-          <p>Plâtre ciselé, soubassements de zellige, chaises de velours rouge et lanternes en cuivre. On s'installe ici comme dans une maison de famille, midi et soir, du mardi au dimanche.</p>
+        <div class="bloc-couleur reveal">
+          <div class="maison-grid">
+            <div>
+              <h2 id="titre-maison">Comme à la maison</h2>
+              <p>Plâtre ciselé, soubassements de zellige, chaises de velours rouge et lanternes en cuivre. L'équipe vous accueille midi et soir, du mardi au dimanche, dans trois salons climatisés.</p>
+              <div class="maison-chiffres">
+                <p class="sticker laiton">80<small>couverts</small></p>
+                <p class="sticker">3<small>salons</small></p>
+                <p class="sticker laiton">6/7<small>jours</small></p>
+              </div>
+            </div>
+            <div class="polaroids">
+              <figure><img src="assets/img/salle-banquet.webp" width="681" height="908" alt="Grande table dressée sous les murs en plâtre sculpté" loading="lazy"><figcaption>Le grand salon</figcaption></figure>
+              <figure><img src="assets/img/salle-1.webp" width="566" height="291" alt="Salle avec paravent peint et lanterne" loading="lazy"><figcaption>La salle</figcaption></figure>
+              <figure><img src="assets/img/salle-3.webp" width="566" height="291" alt="Le comptoir et les tables dressées" loading="lazy"><figcaption>Le comptoir</figcaption></figure>
+            </div>
+          </div>
         </div>
-        <div class="salles reveal">
-          <figure><img src="assets/img/salle-banquet.webp" width="681" height="908" alt="Grande table dressée sous les murs en plâtre sculpté" loading="lazy"><figcaption>Le grand salon</figcaption></figure>
-          <figure><img src="assets/img/salle-1.webp" width="566" height="291" alt="Salle avec paravent peint et lanterne" loading="lazy"><figcaption>La salle principale</figcaption></figure>
-          <figure><img src="assets/img/salle-2.webp" width="566" height="291" alt="Rangée de tables et appliques murales" loading="lazy"><figcaption>Le petit salon</figcaption></figure>
-          <figure><img src="assets/img/salle-3.webp" width="566" height="291" alt="Le comptoir et les tables dressées" loading="lazy"><figcaption>Le comptoir</figcaption></figure>
-          <figure><img src="assets/img/buffet.webp" width="566" height="291" alt="Buffet dressé avec vases en cuivre" loading="lazy"><figcaption>Le buffet des réceptions</figcaption></figure>
-        </div>
-        <dl class="faits">
+        <dl class="faits reveal">
           <div><dt>Fait maison</dt><dd>Semoule, bouillons, tajines et pâtisseries préparés sur place, avec des produits frais.</dd></div>
-          <div><dt>Salles climatisées</dt><dd>Trois salles, dont une à privatiser pour vos repas de groupe.</dd></div>
+          <div><dt>Salle à privatiser</dt><dd>Une de nos trois salles pour vos repas de groupe.</dd></div>
           <div><dt>À emporter</dt><dd>10 % de remise sur toute la carte. Livraison via Uber Eats et Deliveroo.</dd></div>
           <div><dt>Paiement</dt><dd>Espèces, carte bancaire et titres-restaurant.</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="section a-la-carte" id="incontournables" aria-labelledby="titre-carte">
-      <div class="wrap">
-        <div class="section-tete reveal">
-          <h2 id="titre-carte">Ce que l'on vient manger ici</h2>
-          <p>Un aperçu de la carte. Elle compte aussi des briks, des pastillas, une douzaine de tajines, des coupes glacées et des vins du Maroc.</p>
-        </div>
-        <div class="ardoise reveal">
-          <ul class="plats">
-            <li class="plat"><img src="assets/img/maison-couscous-tajine.webp" width="566" height="291" alt="" loading="lazy"><div><h3>Couscous royal</h3><p>Agneau, brochette, merguez et poulet, bouillon de légumes</p></div><span class="prix">21 €</span></li>
-            <li class="plat"><img src="assets/img/maison-tajine-pruneaux.webp" width="1024" height="768" alt="" loading="lazy"><div><h3>Tajine agneau, pruneaux et amandes</h3><p>Agneau, oignons, pruneaux, amandes</p></div><span class="prix">18 €</span></li>
-            <li class="plat"><img src="assets/img/couscous.webp" width="1000" height="563" alt="" loading="lazy"><div><h3>Couscous méchoui</h3><p>Épaule d'agneau grillée au four, semoule et bouillon</p></div><span class="prix">24 €</span></li>
-            <li class="plat"><img src="assets/img/maison-tajine-poulet.webp" width="700" height="420" alt="" loading="lazy"><div><h3>Tajine poulet</h3><p>Poulet, olives, citron, oignons</p></div><span class="prix">16 €</span></li>
-            <li class="plat"><img src="assets/img/brochettes.webp" width="1000" height="1333" alt="" loading="lazy"><div><h3>Grillades du chef</h3><p>Brochette de poulet, brochette d'agneau, merguez</p></div><span class="prix">20 €</span></li>
-            <li class="plat"><img src="assets/img/maison-mechouia.webp" width="1024" height="768" alt="" loading="lazy"><div><h3>Méchouïa</h3><p>Poivrons, tomates, ail</p></div><span class="prix">6 €</span></li>
-            <li class="plat"><img src="assets/img/maison-salade-oranges.webp" width="1024" height="768" alt="" loading="lazy"><div><h3>Salade d'oranges</h3><p>Cannelle et eau de fleur d'oranger</p></div><span class="prix">7 €</span></li>
-            <li class="plat"><img src="assets/img/the-menthe.webp" width="1000" height="1333" alt="" loading="lazy"><div><h3>Thé à la menthe fraîche</h3><p>Servi à la marocaine, avec ou sans pignons</p></div><span class="prix">2,50 €</span></li>
-          </ul>
-          <div class="ardoise-pied">
-            <p>Menu enfant à 10 € pour les moins de 10 ans.</p>
-            <div class="actions">
-              <a class="btn btn-rouge" href="carte.html"><svg aria-hidden="true"><use href="assets/icons.svg#u-menu-book"/></svg>Toute la carte</a>
-              <a class="btn btn-ligne" href="assets/carte-au-sud-du-maroc.pdf" download><svg aria-hidden="true"><use href="assets/icons.svg#u-download"/></svg>Carte en PDF</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="plats" aria-labelledby="titre-plats">
       <div class="wrap">
         <div class="section-tete reveal">
-          <h2 id="titre-plats">Nos plats en photos</h2>
+          <h2 id="titre-plats">Sortis de nos cuisines</h2>
           <p>Photographiés au restaurant. Touchez une photo pour l'agrandir.</p>
         </div>
         <div class="galerie" data-gallery>
-          <button type="button"><figure><img src="assets/img/maison-tajine-legumes.webp" width="1024" height="768" alt="Tajine d'agneau aux légumes" loading="lazy"><figcaption>Tajine agneau et légumes</figcaption></figure></button>
+          <button type="button"><figure><img src="assets/img/maison-tajine-legumes.webp" width="1024" height="768" alt="Tajine d'agneau aux légumes" loading="lazy"><figcaption>Tajine aux légumes</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-couscous-tajine.webp" width="566" height="291" alt="Semoule et tajine de poulet aux légumes" loading="lazy"><figcaption>Couscous et tajine</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-mechouia.webp" width="1024" height="768" alt="Méchouïa aux olives noires" loading="lazy"><figcaption>Méchouïa</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-tajine-poulet.webp" width="700" height="420" alt="Tajine de poulet dans son plat en terre" loading="lazy"><figcaption>Tajine de poulet</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-salade-oranges.webp" width="1024" height="768" alt="Salade d'oranges à la cannelle" loading="lazy"><figcaption>Salade d'oranges</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-plateau-patisseries.webp" width="1024" height="768" alt="Plateau de pâtisseries et briouates" loading="lazy"><figcaption>Plateau de réception</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/maison-tajine-pruneaux.webp" width="1024" height="768" alt="Tajine aux pruneaux et amandes" loading="lazy"><figcaption>Tajine aux pruneaux</figcaption></figure></button>
-          <button type="button"><figure><img src="assets/img/maison-patisseries.webp" width="1024" height="768" alt="Pâtisseries orientales" loading="lazy"><figcaption>Pâtisseries orientales</figcaption></figure></button>
-          <button type="button"><figure><img src="assets/img/salle-banquet.webp" width="681" height="908" alt="Table dressée pour un repas de groupe" loading="lazy"><figcaption>Repas de groupe</figcaption></figure></button>
+          <button type="button"><figure><img src="assets/img/maison-patisseries.webp" width="1024" height="768" alt="Pâtisseries orientales" loading="lazy"><figcaption>Pâtisseries</figcaption></figure></button>
+          <button type="button"><figure><img src="assets/img/salle-2.webp" width="566" height="291" alt="Le petit salon et ses appliques" loading="lazy"><figcaption>Le petit salon</figcaption></figure></button>
           <button type="button"><figure><img src="assets/img/buffet.webp" width="566" height="291" alt="Buffet de réception" loading="lazy"><figcaption>Buffet</figcaption></figure></button>
         </div>
       </div>
     </section>
 
-    <section class="section maison" id="receptions" aria-labelledby="titre-receptions">
-      <div class="wrap receptions-grid">
-        <div class="receptions-photo reveal"><img src="assets/img/maison-plateau-patisseries.webp" width="1024" height="768" alt="Plateau de pâtisseries orientales préparé pour une réception" loading="lazy"></div>
-        <div class="reveal">
-          <h2 id="titre-receptions">Réceptions et service traiteur</h2>
-          <p>Couscous pour une grande tablée, méchoui, plateaux de pâtisseries : nous préparons vos fêtes, à emporter ou servies dans une de nos salles privatisée.</p>
-          <ul class="occasions" aria-label="Occasions">
-            <li>Mariages</li><li>Baptêmes</li><li>Anniversaires</li><li>Séminaires</li><li>Repas de groupe</li>
-          </ul>
-          <p>Livraison possible à partir de 10 plats commandés.</p>
-          <a class="btn btn-rouge" href="tel:+33651547845"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Demander un devis au 06 51 54 78 45</a>
+    <section class="section receptions" id="receptions" aria-labelledby="titre-receptions">
+      <div class="wrap">
+        <div class="bloc-couleur velours reveal">
+          <div class="illus" aria-hidden="true"><svg><use href="assets/icons.svg#i-tajine"/></svg></div>
+          <div class="receptions-grid">
+            <div>
+              <h2 id="titre-receptions">Vos fêtes, notre couscous</h2>
+              <p>Couscous pour une grande tablée, méchoui, plateaux de pâtisseries : nous préparons vos réceptions, à emporter ou servies dans une de nos salles privatisée. Livraison possible dès 10 plats.</p>
+              <ul class="occasions" aria-label="Occasions">
+                <li>Mariages</li><li>Baptêmes</li><li>Anniversaires</li><li>Séminaires</li><li>Repas de groupe</li>
+              </ul>
+              <a class="btn btn-blanc" href="tel:+33651547845"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Devis au 06 51 54 78 45</a>
+            </div>
+            <div class="receptions-photo">
+              <img src="assets/img/maison-plateau-patisseries.webp" width="1024" height="768" alt="Plateau de pâtisseries orientales préparé pour une réception" loading="lazy">
+              <p class="sticker laiton">Service<br>traiteur</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section venir" id="venir" aria-labelledby="titre-venir">
+    <section class="wrap" aria-label="Réservation">
+      <div class="appel reveal">
+        <h2>Une envie de couscous ce soir ?</h2>
+        <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>01 60 02 93 19</a>
+      </div>
+    </section>
+
+    <section class="section" id="venir" aria-labelledby="titre-venir">
       <div class="wrap">
         <div class="section-tete reveal">
           <h2 id="titre-venir">Réserver et venir</h2>

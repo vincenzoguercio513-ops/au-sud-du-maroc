@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>La carte du restaurant Au Sud du Maroc à Ozoir-la-Ferrière</title>
   <meta name="description" content="La carte du restaurant Au Sud du Maroc : entrées, couscous, tajines, grillades, desserts, menu enfant à 10 €, boissons et vins. Tout est fait maison. 10 % de remise à emporter.">
-  <meta name="theme-color" content="#fbf9f4">
+  <meta name="theme-color" content="#12697a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="La carte du restaurant Au Sud du Maroc">
   <meta property="og:description" content="Couscous, tajines, grillades, pastillas et pâtisseries orientales, faits maison.">
   <meta property="og:image" content="assets/img/maison-couscous-tajine.webp">
-  <link rel="preload" href="assets/fonts/amiri-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/readex-pro-300-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -32,13 +32,13 @@
           <li><a href="index.html#venir">Venir</a></li>
         </ul>
         <div class="nav-mobile">
-          <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver au 01 60 02 93 19</a>
-          <a class="btn btn-ligne" href="assets/carte-au-sud-du-maroc.pdf" download>Carte en PDF</a>
+          <a class="btn btn-blanc" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver au 01 60 02 93 19</a>
+          <a class="btn btn-ligne-clair" href="assets/carte-au-sud-du-maroc.pdf" download>Carte en PDF</a>
         </div>
       </nav>
       <div class="header-actions">
         <a class="header-tel" href="tel:+33160029319" aria-label="Appeler le restaurant au 01 60 02 93 19"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg><span>01 60 02 93 19</span></a>
-        <a class="btn btn-rouge" href="tel:+33160029319">Réserver</a>
+        <a class="btn btn-blanc" href="tel:+33160029319">Réserver</a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>
           <svg class="i-open" aria-hidden="true"><use href="assets/icons.svg#u-burger"/></svg>
           <svg class="i-close" aria-hidden="true"><use href="assets/icons.svg#u-close"/></svg>
@@ -50,9 +50,11 @@
 
   <main id="contenu">
     <section class="carte-intro" aria-labelledby="titre-carte">
+      <div class="illus" aria-hidden="true"><svg><use href="assets/icons.svg#i-couscous"/></svg></div>
+      <p class="sticker zellige">-10 %<small>à emporter</small></p>
       <div class="wrap">
         <h1 id="titre-carte">La carte</h1>
-        <p class="lede">Tout est préparé sur place, avec des produits frais. À emporter, la carte entière est à 10 % de moins. Prix nets, service compris.</p>
+        <p class="lede">Tout est préparé sur place, avec des produits frais. Prix nets, service compris.</p>
         <div class="actions">
           <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Réserver au 01 60 02 93 19</a>
           <a class="btn btn-ligne" href="assets/carte-au-sud-du-maroc.pdf" download><svg aria-hidden="true"><use href="assets/icons.svg#u-download"/></svg>Télécharger la carte en PDF</a>
@@ -253,16 +255,18 @@
     </section>
     <section class="rubrique" id="enfant" aria-labelledby="t-enfant">
       <div class="wrap">
-        <div class="enfant reveal">
-          <p class="prix-gros">10 €<small>pour les moins de 10 ans</small></p>
-          <div>
-            <h2 id="t-enfant">Menu enfant</h2>
-            <ul>
-              <li>Poulet, 1 merguez, steak haché ou 1 brochette de poulet</li>
-              <li>Avec frites, semoule ou haricots verts</li>
-              <li>2 boules de glace au choix</li>
-              <li>1 boisson : jus d'orange ou Coca-Cola</li>
-            </ul>
+        <div class="bloc-couleur reveal">
+          <div class="enfant">
+            <p class="sticker">10 €<small>moins de 10 ans</small></p>
+            <div>
+              <h2 id="t-enfant">Menu enfant</h2>
+              <ul>
+                <li>Poulet, 1 merguez, steak haché ou 1 brochette de poulet</li>
+                <li>Avec frites, semoule ou haricots verts</li>
+                <li>2 boules de glace au choix</li>
+                <li>1 boisson : jus d'orange ou Coca-Cola</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -491,7 +495,6 @@
     <a class="btn btn-ligne" href="assets/carte-au-sud-du-maroc.pdf" download><svg aria-hidden="true"><use href="assets/icons.svg#u-download"/></svg>Carte PDF</a>
     <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Appeler</a>
   </div>
-
 
   <script src="assets/js/main.js" defer></script>
 </body>

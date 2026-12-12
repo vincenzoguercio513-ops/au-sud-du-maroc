@@ -33,6 +33,6 @@ Photos du restaurant : Au Sud du Maroc. Photos d'illustration des catégories : 
 
 ## Polices et cookies
 
-Les polices (Amiri, Readex Pro et Great Vibes, licence SIL Open Font License) sont hébergées dans `assets/fonts/` : aucune requête vers Google Fonts.
+Les polices (Lilita One, Readex Pro et Great Vibes, licence SIL Open Font License) sont hébergées dans `assets/fonts/` : aucune requête vers Google Fonts.
 
 Le plan Google Maps n'est chargé qu'après un clic sur « J'accepte les cookies Google Maps ». Le choix est gardé dans le `localStorage` du navigateur et peut être retiré par le lien « Cookies Google Maps » en bas de page.
