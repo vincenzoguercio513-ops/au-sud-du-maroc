@@ -28,9 +28,9 @@
       toggle.querySelector(".sr-only").textContent = open ? "Fermer le menu" : "Ouvrir le menu";
       document.body.style.overflow = open ? "hidden" : "";
     });
-    document.querySelectorAll(".main-nav a").forEach(function (a) { a.addEventListener("click", closeNav); });
+    document.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", closeNav); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeNav(); });
-    window.matchMedia("(min-width: 961px)").addEventListener("change", closeNav);
+    window.matchMedia("(min-width: 921px)").addEventListener("change", closeNav);
   }
 
   /* ---------- Apparition au défilement ---------- */
