@@ -4,33 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Au Sud du Maroc, restaurant marocain à Ozoir-la-Ferrière</title>
-  <meta name="description" content="Restaurant marocain face à l'église d'Ozoir-la-Ferrière. Couscous, tajines, grillades et pâtisseries faits maison. Trois salles, 80 couverts, 10 % de remise à emporter. Réservation au 01 60 02 93 19.">
+  <meta name="description" content="Restaurant marocain face à l'église d'Ozoir-la-Ferrière : couscous, tajines et grillades faits maison, 10 % de remise à emporter. Réservez au 01 60 02 93 19.">
   <meta name="theme-color" content="#12697a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://au-sud-du-maroc.onrender.com/">
   <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://au-sud-du-maroc.onrender.com/">
+  <meta property="og:site_name" content="Au Sud du Maroc">
   <meta property="og:title" content="Au Sud du Maroc, restaurant marocain à Ozoir-la-Ferrière">
   <meta property="og:description" content="Couscous, tajines et grillades faits maison, face à l'église d'Ozoir-la-Ferrière.">
-  <meta property="og:image" content="assets/img/maison-tajine-pruneaux.webp">
+  <meta property="og:image" content="https://au-sud-du-maroc.onrender.com/assets/img/maison-tajine-pruneaux.webp">
+  <meta property="og:image:alt" content="Tajine d'agneau aux pruneaux et amandes servi au restaurant">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="fr_FR">
   <link rel="preload" href="assets/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/readex-pro-300-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Au Sud du Maroc",
-    "servesCuisine": ["Marocaine"],
-    "telephone": "+33160029319",
-    "priceRange": "€€",
-    "address": { "@type": "PostalAddress", "streetAddress": "65 avenue du Général de Gaulle", "postalCode": "77330", "addressLocality": "Ozoir-la-Ferrière", "addressCountry": "FR" },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "12:00", "closes": "14:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "19:00", "closes": "22:00" }
-    ],
-    "hasMenu": "carte.html",
-    "acceptsReservations": "True"
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://au-sud-du-maroc.onrender.com/#restaurant",
+  "name": "Au Sud du Maroc",
+  "url": "https://au-sud-du-maroc.onrender.com/",
+  "description": "Restaurant marocain à Ozoir-la-Ferrière, face à l'église. Couscous, tajines, grillades et pâtisseries faits maison, sur place, à emporter et en traiteur.",
+  "image": [
+    "https://au-sud-du-maroc.onrender.com/assets/img/maison-tajine-pruneaux.webp",
+    "https://au-sud-du-maroc.onrender.com/assets/img/salle-banquet.webp",
+    "https://au-sud-du-maroc.onrender.com/assets/img/maison-couscous-tajine.webp"
+  ],
+  "servesCuisine": [
+    "Marocaine",
+    "Couscous",
+    "Tajine"
+  ],
+  "telephone": "+33160029319",
+  "priceRange": "€€",
+  "paymentAccepted": "Espèces, carte bancaire, titres-restaurant",
+  "currenciesAccepted": "EUR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "65 avenue du Général de Gaulle",
+    "postalCode": "77330",
+    "addressLocality": "Ozoir-la-Ferrière",
+    "addressRegion": "Île-de-France",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.762363,
+    "longitude": 2.668606
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=65+avenue+du+G%C3%A9n%C3%A9ral+de+Gaulle+77330+Ozoir-la-Ferri%C3%A8re",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "12:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "19:00",
+      "closes": "22:00"
+    }
+  ],
+  "hasMenu": "https://au-sud-du-maroc.onrender.com/carte.html#menu",
+  "acceptsReservations": true,
+  "sameAs": [
+    "https://www.restaurant-marocain-ozoir.fr/",
+    "https://fr.restaurantguru.com/Au-Sud-Du-Maroc-Ozoir-la-Ferriere",
+    "https://restoranking.fr/r/au-sud-du-maroc_145562"
+  ]
+}
   </script>
 </head>
 <body>
@@ -47,7 +108,8 @@
           <li><a href="carte.html">La carte</a></li>
           <li><a href="#maison">La maison</a></li>
           <li><a href="#plats">Nos plats</a></li>
-          <li><a href="index.html#receptions">Réceptions</a></li>
+          <li><a href="traiteur.html">Traiteur</a></li>
+          <li><a href="#infos">Infos</a></li>
           <li><a href="#venir">Venir</a></li>
         </ul>
         <div class="nav-mobile">
@@ -71,11 +133,11 @@
     <section class="ouverture" aria-labelledby="titre">
       <div class="illus il-1" aria-hidden="true"><svg><use href="assets/icons.svg#i-lantern"/></svg></div>
       <div class="illus il-2" aria-hidden="true"><svg><use href="assets/icons.svg#i-teapot"/></svg></div>
-      <p class="sticker st-1">Fait<br>maison</p>
-      <p class="sticker zellige st-2">-10 %<small>à emporter</small></p>
+      <p class="sticker st-1">Fait <br>maison</p>
+      <p class="sticker zellige st-2">-10 % <small>à emporter</small></p>
       <div class="wrap">
-        <p class="ouverture-lieu"><svg aria-hidden="true"><use href="assets/icons.svg#u-pin"/></svg>Face à l'église d'Ozoir-la-Ferrière</p>
-        <h1 id="titre"><span class="l1">Le Maroc</span><br><span class="l2">à votre table</span></h1>
+        <p class="ouverture-lieu"><svg aria-hidden="true"><use href="assets/icons.svg#u-pin"/></svg>65 avenue du Général de Gaulle, face à l'église</p>
+        <h1 id="titre"><span class="h1-kicker">Restaurant marocain à Ozoir-la-Ferrière</span> <span class="l1">Le Maroc</span> <span class="l2">à votre table</span></h1>
         <p class="lede">Couscous, tajines et grillades faits maison, servis dans trois salons de zellige et de plâtre sculpté. Sur place, à emporter ou pour vos réceptions.</p>
         <div class="actions">
           <a class="btn btn-rouge" href="carte.html"><svg aria-hidden="true"><use href="assets/icons.svg#u-menu-book"/></svg>Voir la carte</a>
@@ -94,7 +156,7 @@
       <div class="wrap">
         <div class="section-tete centre reveal">
           <h2 id="titre-carte">Nos incontournables</h2>
-          <p>Ce que l'on vient manger ici. La carte compte aussi des briks, des pastillas, une douzaine de tajines et des vins du Maroc.</p>
+          <p>Les plats qu'on vient manger dans notre restaurant marocain d'Ozoir-la-Ferrière. La carte compte aussi des briks, des pastillas, une douzaine de tajines et des vins du Maroc.</p>
         </div>
         <ul class="plats">
           <li class="plat"><h3>Couscous royal</h3><img src="assets/img/maison-couscous-tajine.webp" width="566" height="291" alt="" loading="lazy"><p>Agneau, brochette, merguez et poulet</p><span class="prix">21 €</span></li>
@@ -122,9 +184,9 @@
               <h2 id="titre-maison">Comme à la maison</h2>
               <p>Plâtre ciselé, soubassements de zellige, chaises de velours rouge et lanternes en cuivre. L'équipe vous accueille midi et soir, du mardi au dimanche, dans trois salons climatisés.</p>
               <div class="maison-chiffres">
-                <p class="sticker laiton">80<small>couverts</small></p>
-                <p class="sticker">3<small>salons</small></p>
-                <p class="sticker laiton">6/7<small>jours</small></p>
+                <p class="sticker laiton">80 <small>couverts</small></p>
+                <p class="sticker">3 <small>salons</small></p>
+                <p class="sticker laiton">6/7 <small>jours</small></p>
               </div>
             </div>
             <div class="polaroids">
@@ -175,11 +237,11 @@
               <ul class="occasions" aria-label="Occasions">
                 <li>Mariages</li><li>Baptêmes</li><li>Anniversaires</li><li>Séminaires</li><li>Repas de groupe</li>
               </ul>
-              <a class="btn btn-blanc" href="tel:+33651547845"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Devis au 06 51 54 78 45</a>
+              <div class="actions-ligne"><a class="btn btn-blanc" href="tel:+33651547845"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>Devis au 06 51 54 78 45</a> <a class="btn btn-ligne-clair" href="traiteur.html">Le service traiteur</a></div>
             </div>
             <div class="receptions-photo">
               <img src="assets/img/maison-plateau-patisseries.webp" width="1024" height="768" alt="Plateau de pâtisseries orientales préparé pour une réception" loading="lazy">
-              <p class="sticker laiton">Service<br>traiteur</p>
+              <p class="sticker laiton">Service <br>traiteur</p>
             </div>
           </div>
         </div>
@@ -190,6 +252,25 @@
       <div class="appel reveal">
         <h2>Une envie de couscous ce soir ?</h2>
         <a class="btn btn-rouge" href="tel:+33160029319"><svg aria-hidden="true"><use href="assets/icons.svg#u-phone"/></svg>01 60 02 93 19</a>
+      </div>
+    </section>
+
+    <section class="section" id="infos" aria-labelledby="titre-infos">
+      <div class="wrap">
+        <div class="section-tete reveal">
+          <h2 id="titre-infos">Infos pratiques</h2>
+          <p>Les questions qu'on nous pose le plus souvent au téléphone.</p>
+        </div>
+        <div class="infos">
+          <div class="info"><h3>Quand êtes-vous ouverts ?</h3><p>Du mardi au dimanche, de 12h à 14h et de 19h à 22h. Le restaurant est fermé le lundi.</p></div>
+          <div class="info"><h3>Comment réserver une table ?</h3><p>Par téléphone au <a href="tel:+33160029319">01 60 02 93 19</a>. Pour un groupe, appelez le <a href="tel:+33651547845">06 51 54 78 45</a> : une de nos trois salles peut être privatisée.</p></div>
+          <div class="info"><h3>Peut-on commander à emporter ?</h3><p>Oui, toute la carte est disponible à emporter avec 10 % de remise. Appelez avant de passer pour que tout soit prêt.</p></div>
+          <div class="info"><h3>Livrez-vous ?</h3><p>Vous nous trouvez sur Uber Eats et Deliveroo. Pour les commandes à partir de 10 plats, nous livrons nous-mêmes.</p></div>
+          <div class="info"><h3>Quels moyens de paiement ?</h3><p>Espèces, carte bancaire et titres-restaurant.</p></div>
+          <div class="info"><h3>Y a-t-il un menu pour les enfants ?</h3><p>Oui, à 10 € pour les moins de 10 ans : un plat avec garniture, deux boules de glace et une boisson.</p></div>
+          <div class="info"><h3>Combien coûte un repas ?</h3><p>Les entrées vont de 5 € à 19 €, les couscous de 14 € à 24 €, les tajines de 16 € à 21 €. <a href="carte.html">Voir toute la carte</a>.</p></div>
+          <div class="info"><h3>Faites-vous traiteur ?</h3><p>Oui, pour les mariages, baptêmes, anniversaires et séminaires. <a href="traiteur.html">Découvrir le service traiteur</a>.</p></div>
+        </div>
       </div>
     </section>
 
@@ -254,7 +335,7 @@
           <ul>
             <li><a href="carte.html">La carte</a></li>
             <li><a href="assets/carte-au-sud-du-maroc.pdf" download>Carte en PDF</a></li>
-            <li><a href="index.html#receptions">Réceptions et traiteur</a></li>
+            <li><a href="traiteur.html">Traiteur et réceptions</a></li>
           </ul>
         </div>
         <div>

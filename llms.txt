@@ -1,0 +1,21 @@
+# Au Sud du Maroc
+
+> Restaurant marocain à Ozoir-la-Ferrière (Seine-et-Marne, 77), face à l'église. Cuisine marocaine faite maison avec des produits frais : couscous, tajines, grillades, pastillas, pâtisseries orientales. Sur place, à emporter (10 % de remise) et service traiteur pour les réceptions.
+
+## Infos pratiques
+
+- Adresse : 65 avenue du Général de Gaulle, 77330 Ozoir-la-Ferrière, face à l'église
+- Téléphone : 01 60 02 93 19 (restaurant), 06 51 54 78 45 (mobile, traiteur et groupes)
+- Horaires : du mardi au dimanche, de 12h à 14h et de 19h à 22h. Fermé le lundi.
+- Réservation : par téléphone
+- Salle : trois salles climatisées, 80 couverts, une salle privatisable pour les groupes
+- À emporter : 10 % de remise sur toute la carte. Livraison via Uber Eats et Deliveroo, et livraison directe à partir de 10 plats.
+- Paiement : espèces, carte bancaire, titres-restaurant
+- Prix : entrées de 5 € à 19 €, couscous de 14 € à 24 €, tajines de 16 € à 21 €, menu enfant 10 € (moins de 10 ans)
+
+## Pages
+
+- [Accueil](https://au-sud-du-maroc.onrender.com/) : présentation, plats incontournables, salles, infos pratiques, accès
+- [La carte](https://au-sud-du-maroc.onrender.com/carte.html) : carte complète avec les prix (entrées, couscous, tajines, grillades, desserts, menu enfant, boissons, vins)
+- [Traiteur et réceptions](https://au-sud-du-maroc.onrender.com/traiteur.html) : mariages, baptêmes, anniversaires, séminaires, repas de groupe
+- [Carte en PDF](https://au-sud-du-maroc.onrender.com/assets/carte-au-sud-du-maroc.pdf)
