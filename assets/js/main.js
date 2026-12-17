@@ -133,34 +133,54 @@
   }
 
   /* ---------- Google Maps : chargé seulement après consentement ---------- */
+  /* Accord gardé 13 mois au plus (recommandation CNIL), puis redemandé.
+     Format : "oui:<horodatage>". Une ancienne valeur sans date ne compte plus. */
   var CONSENT_KEY = "consent-google-maps";
+  var CONSENT_MAX = 395 * 24 * 60 * 60 * 1000;
   var mapBox = document.querySelector("[data-map]");
   function hasMapConsent() {
-    try { return localStorage.getItem(CONSENT_KEY) === "oui"; } catch (e) { return false; }
+    try {
+      var v = localStorage.getItem(CONSENT_KEY) || "";
+      var m = /^oui:(\d+)$/.exec(v);
+      if (m && Date.now() - parseInt(m[1], 10) < CONSENT_MAX) return true;
+      if (v) localStorage.removeItem(CONSENT_KEY);
+    } catch (e) {}
+    return false;
+  }
+  function revokeMap() {
+    try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
+    window.location.reload();
   }
   function loadMap() {
-    if (!mapBox) return;
+    if (!mapBox || mapBox.classList.contains("is-loaded")) return;
     var iframe = document.createElement("iframe");
     iframe.title = "Plan d'accès au restaurant Au Sud du Maroc";
     iframe.src = mapBox.getAttribute("data-map-src");
     iframe.loading = "lazy";
     iframe.referrerPolicy = "no-referrer-when-downgrade";
-    mapBox.replaceWith(iframe);
-    mapBox = null;
+    var off = document.createElement("button");
+    off.type = "button";
+    off.className = "plan-retirer";
+    off.textContent = "Masquer la carte et retirer mon accord";
+    off.addEventListener("click", revokeMap);
+    mapBox.innerHTML = "";
+    mapBox.appendChild(iframe);
+    mapBox.appendChild(off);
+    mapBox.classList.add("is-loaded");
   }
   if (mapBox) {
-    if (hasMapConsent()) loadMap();
-    var accept = mapBox && mapBox.querySelector("[data-map-accept]");
+    var accept = mapBox.querySelector("[data-map-accept]");
     if (accept) accept.addEventListener("click", function () {
-      try { localStorage.setItem(CONSENT_KEY, "oui"); } catch (e) {}
+      try { localStorage.setItem(CONSENT_KEY, "oui:" + Date.now()); } catch (e) {}
       loadMap();
     });
+    if (hasMapConsent()) loadMap();
   }
   document.querySelectorAll("[data-map-revoke]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var had = hasMapConsent();
+      if (had && mapBox && mapBox.classList.contains("is-loaded")) { revokeMap(); return; }
       try { localStorage.removeItem(CONSENT_KEY); } catch (e) {}
-      if (had && document.querySelector("iframe[src*='google.com/maps']")) { window.location.reload(); return; }
       btn.textContent = had ? "Consentement Google Maps retiré" : "Aucun cookie Google Maps accepté";
     });
   });
