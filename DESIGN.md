@@ -1,43 +1,56 @@
 # Au Sud du Maroc : design system
 
-Le site reprend la salle du restaurant telle qu'elle est : murs en plâtre sculpté blanc, soubassements en zellige bleu turquoise et blanc, chaises en velours rouge, nappes blanches, lanternes en laiton. La façade est une maison de ville face à l'église d'Ozoir-la-Ferrière.
+## D'où vient la direction
+
+Elle reprend la marque que le restaurant utilise déjà :
+- le logo : un bandeau **orange safran** avec « Au Sud du Maroc » en blanc ;
+- le **bordeaux** sombre de leur site et de leur carte papier ;
+- la **façade de nuit**, face à l'église, avec ses arches de **néon rouge et vert** au-dessus des fenêtres ;
+- la **rosace** rouge et noire de leur site ;
+- la porte en zellige qui ferme leur site.
+
+Le site se lit comme une soirée au restaurant : fond sombre et chaud, lumière orange, arches lumineuses.
 
 ## Couleurs
 
 | Nom | Valeur | Rôle |
 |---|---|---|
-| Plâtre | `#fbf9f4` | Fond des pages |
-| Nappe | `#ffffff` | Cartes, carte des plats |
-| Zellige | `#12697a` | Frise, liens, bandeaux de section |
-| Zellige nuit | `#0d3640` | Texte principal, pied de page |
-| Velours | `#a3172a` | Boutons d'action, prix |
-| Laiton | `#c99a4a` | Pastilles, étoiles des bandeaux |
+| Nuit | `#1f0a0e` | Fond principal |
+| Bordeaux | `#4a0d17` | Surfaces, sections alternées, cartes |
+| Bordeaux clair | `#6b1522` | Bordures, survols |
+| Safran | `#e36300` | Logo, bouton principal (texte nuit dessus), bandeau traiteur |
+| Crème | `#f6eadb` | Texte principal |
+| Crème doux | `#d8c3ae` | Texte secondaire |
+| Néon rouge | `#ff4b5c` | Contour des arches uniquement |
+| Néon vert | `#3ee07f` | Contour intérieur des arches uniquement |
+
+Sur safran, le texte courant est toujours nuit. Le blanc est réservé au nom du logo, en grand corps (24 px et plus), comme sur l'enseigne.
 
 ## Typographie
 
-- Titres : **Lilita One**, en capitales, très gras, légèrement inclinés dans les grandes accroches.
-- Texte : **Readex Pro** 300 à 600.
-- Nom du restaurant : **Great Vibes**, seulement dans le logo, comme sur leur carte papier.
-
-## Style
-
-Affiche gourmande et joyeuse, sur la base des couleurs de la salle :
-- en-tête plein en turquoise zellige ;
-- bandeaux inclinés qui défilent avec les spécialités, séparés par l'étoile du zellige ;
-- cartes de plats sur fond de rayons (velours ou zellige), photo ronde comme une assiette, prix en étiquette ;
-- pastilles en étoile pour les infos clés (fait maison, -10 % à emporter, 80 couverts) ;
-- illustrations au trait (lanterne, théière, tajine) en rouge très clair ;
-- grands blocs de couleur arrondis avec un léger grain de papier.
+- Titres : **Calistoga**, empattements ronds et chaleureux, proche du lettrage du logo.
+- Texte : **Figtree** 300 à 700.
+- Pas d'écriture manuscrite.
 
 ## Signature
 
-La **frise de zellige** et l'étoile à huit branches, reprises dans les bandeaux et le pied de page.
+**L'arche en néon** : arche marocaine (haut arrondi) cernée d'un trait rouge lumineux et d'un trait vert intérieur, comme sur la façade. Elle encadre la photo de la façade dans l'ouverture et les photos des plats. Les arches ne servent qu'à cadrer des photos.
+
+Ornement secondaire : la rosace du restaurant, en filigrane, jamais plus d'une par écran.
+
+## Mise en page
+
+- En-tête sombre avec le logo en bandeau safran.
+- Ouverture en deux colonnes : texte à gauche, façade de nuit dans l'arche en néon à droite.
+- Plats en vitrine : photos dans des arches, nom et prix dessous.
+- Un seul grand aplat safran par page (traiteur).
+- La porte en zellige en bandeau photo au-dessus du pied de page.
 
 ## Règles
 
-- Pas de tirets décoratifs, pas de points médians entre les mots.
-- Photos du restaurant en priorité ; photos Unsplash seulement là où il n'en existe pas.
-- Boutons : rouge velours en relief pour l'action principale, contour pour la secondaire, blanc sur fond coloré. Hauteur minimale 48 px.
-- Rayons : 10 px (cartes), 22 px (grands blocs), 6 px (boutons).
-- Animations coupées si le visiteur demande moins de mouvement.
+- Pas de tirets décoratifs, pas de points médians entre les mots, pas de sur-titres en capitales.
+- Photos du restaurant en priorité ; Unsplash seulement là où il n'en existe pas.
+- Boutons : safran plein (texte nuit) pour l'action principale, contour crème pour la secondaire. Hauteur minimale 48 px, rayon 999 px.
+- Rayons : 14 px pour les cartes, arches en `border-radius: 50% 50% … / 38% 38% …`.
+- La lueur des néons ne bouge pas si le visiteur demande moins d'animations.
 - Google Maps chargé uniquement après consentement. Polices hébergées sur le site.
