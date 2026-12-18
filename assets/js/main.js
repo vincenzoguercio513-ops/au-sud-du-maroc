@@ -30,7 +30,7 @@
     });
     document.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", closeNav); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeNav(); });
-    window.matchMedia("(min-width: 921px)").addEventListener("change", closeNav);
+    window.matchMedia("(min-width: 981px)").addEventListener("change", closeNav);
   }
 
   /* ---------- Apparition au défilement ---------- */
@@ -58,20 +58,17 @@
   var openDay = now.day !== 1;
   var isOpen = openDay && services.some(function (s) { return now.minutes >= s[0] && now.minutes < s[1]; });
 
-  var status = document.querySelector("[data-open-status]");
-  if (status) {
-    var dot = status.querySelector(".dot");
-    var label = status.querySelector("[data-open-label]");
-    var text;
-    if (isOpen) { text = "Ouvert en ce moment"; }
-    else if (openDay && now.minutes < 12 * 60) { text = "Ouvre aujourd'hui à 12h"; }
-    else if (openDay && now.minutes >= 14 * 60 && now.minutes < 19 * 60) { text = "Réouverture ce soir à 19h"; }
-    else if (now.day === 1) { text = "Fermé le lundi, ouvert demain dès 12h"; }
-    else if (now.day === 0) { text = "Fermé, réouverture mardi à 12h"; }
-    else { text = "Fermé, ouvert demain dès 12h"; }
-    dot.classList.add(isOpen ? "is-open" : "is-closed");
-    label.textContent = text;
-  }
+  var text;
+  if (isOpen) { text = "Ouvert en ce moment"; }
+  else if (openDay && now.minutes < 12 * 60) { text = "Ouvre aujourd'hui à 12h"; }
+  else if (openDay && now.minutes >= 14 * 60 && now.minutes < 19 * 60) { text = "Réouverture ce soir à 19h"; }
+  else if (now.day === 1) { text = "Fermé le lundi, ouvert demain dès 12h"; }
+  else if (now.day === 0) { text = "Fermé, réouverture mardi à 12h"; }
+  else { text = "Fermé, ouvert demain dès 12h"; }
+  document.querySelectorAll("[data-open-status]").forEach(function (status) {
+    status.querySelector(".dot").classList.add(isOpen ? "is-open" : "is-closed");
+    status.querySelector("[data-open-label]").textContent = text;
+  });
   var row = document.querySelector('[data-hours] tr[data-day="' + now.day + '"]');
   if (row) row.classList.add("is-today");
 

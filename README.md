@@ -33,6 +33,6 @@ Photos du restaurant : Au Sud du Maroc. Photos d'illustration des catégories : 
 
 ## Polices et cookies
 
-La police (Montserrat, licence SIL Open Font License) est hébergée dans `assets/fonts/` : aucune requête vers Google Fonts.
+Les polices (Anton, DM Sans et Permanent Marker, licences libres SIL Open Font License et Apache 2.0) sont hébergées dans `assets/fonts/` : aucune requête vers Google Fonts.
 
 Le plan Google Maps n'est chargé qu'après un clic sur « J'accepte les cookies Google Maps ». Le choix est gardé dans le `localStorage` du navigateur et peut être retiré par le lien « Cookies Google Maps » en bas de page.

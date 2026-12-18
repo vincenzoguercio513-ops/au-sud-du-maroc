@@ -2,45 +2,48 @@
 
 ## Direction
 
-Mise en page de grande brasserie, claire et généreuse, dans l'esprit des sites de chaînes de restaurants à la française (référence de mise en page donnée par le client : hippopotamus.fr). On reprend la structure et le ton, jamais la marque : les couleurs, le logo et les photos sont ceux d'Au Sud du Maroc.
-
-- Fond blanc, texte presque noir, un seul rouge d'action.
-- Titres très gras en capitales, alignés à gauche.
-- Grande photo d'ouverture avec titre blanc en bas à gauche.
-- Plats en photos rondes, séparés par de fins filets verticaux.
-- Bandeau de mots qui défile entre deux sections.
-- Grandes cartes photo arrondies avec texte en surimpression et bouton.
-- Pied de page gris clair.
+Mise en page « grande photo et papier » : en-tête transparent sur une photo plein écran, grands titres condensés en capitales, un groupe de mots écrit à la main, sections qui alternent papier, terre et encre noire. La référence de mise en page est un autre site de restaurant du même propriétaire (anatols-servon.onrender.com). Les couleurs d'accent viennent d'Au Sud du Maroc : le safran du logo et le rouge velours des chaises.
 
 ## Couleurs
 
-| Nom | Valeur | Rôle |
+| Jeton | Valeur | Rôle |
 |---|---|---|
-| Blanc | `#ffffff` | Fond principal |
-| Encre | `#1e1e1e` | Titres et texte |
-| Gris | `#555049` | Texte secondaire |
-| Filet | `#e4dfd8` | Séparateurs |
-| Sable | `#f3f0eb` | Pied de page, encarts |
-| Rouge velours | `#a3172a` | Boutons, liens, icônes : la couleur des chaises de velours du restaurant |
-| Rouge sombre | `#7c0f1f` | Survol |
-| Safran | `#e36300` | Bandeau du logo uniquement, nom en blanc en grand corps |
+| `--ink` | #17120f | Fonds sombres, en-tête au défilement, pied de page, texte des boutons dorés |
+| `--paper` | #f7f1e7 | Fond principal, texte sur fond sombre |
+| `--paper-2` | #eee3d1 | Sections alternées, pastilles de prix |
+| `--argile` | #d8bc95 | Section « La maison » (grain de terre), mots manuscrits de l'ouverture |
+| `--gold-soft` | #d6a75c | Boutons principaux, icônes et sur-titres sur fond sombre |
+| `--gold` | #8a6433 | Sur-titres et icônes sur fond clair |
+| `--rouge` | #b42330 | Mots manuscrits sur fond clair, bandeau qui défile, bouton flottant |
+| `--rouge-clair` | #ec6a54 | Mots manuscrits sur fond sombre |
+| `--safran` | #e36300 | Pastille du logo, étoile décorative des pages intérieures |
 
 ## Typographie
 
-- **Montserrat** pour tout le site, hébergée localement.
-- Titres : 900, capitales, interlettrage léger.
-- Texte : 400 à 600, 16 à 18 px.
-- Boutons : 800, capitales, 14 px, pilule rouge.
+- **Anton** (titres, capitales) : `.hero h1`, `.h-section`, `.page-hero h1`, noms des plats, rubriques de la carte.
+- **DM Sans** (texte, boutons, navigation), graisses 400 à 700.
+- **Permanent Marker** (`.hand`) : un seul groupe de mots par titre, jamais en texte courant.
+- Sur-titres `.eyebrow` : DM Sans 700, capitales espacées.
+
+Les trois polices sont auto-hébergées dans `assets/fonts/`.
 
 ## Composants
 
-- **Boutons** : pilule rouge pleine (texte blanc), pilule contour encre, pilule blanche sur photo. Hauteur 44 px minimum.
-- **Photos** : rondes pour les plats, coins de 20 px pour les cartes.
-- **Icônes** : trait rouge, tirées du sprite `assets/icons.svg`.
+- En-tête fixe transparent, plein (`.is-solid`) après 24 px de défilement ; menu mobile sous 980 px.
+- `.hero` : photo plein écran, statut ouvert ou fermé, titre, deux boutons, encart « Infos pratiques ». `.hero--court` pour le traiteur.
+- `.ticker` : bandeau rouge qui défile (arrêté si mouvement réduit).
+- `.concept` : photo avec tampon rond « 80 couverts » et trois étapes numérotées.
+- `.plats` : cartes photo, prix en pastille papier ; `.plat--grand` (2 × 2) et `.plat--large` (2 × 1).
+- `.carte-apercu` et `.rubriques` : liens vers les rubriques de la carte sur fond noir.
+- `.galerie` : mosaïque avec visionneuse.
+- `.forts` (tuile chiffrée et cartes), `.services` (cartes sur fond noir), `.infos` (questions).
+- `.venir` : horaires, coordonnées, plan Google Maps derrière un consentement (rien n'est chargé avant le clic, accord gardé 13 mois au plus).
+- `.fab` : bouton flottant rouge, « La carte » (ou « Réserver » sur la carte).
+- Carte : `.page-hero` noir, barre de rubriques collante, rubriques alternées, prix en pastille.
 
 ## Règles
 
-- Pas de tirets décoratifs ni de points médians dans les titres.
-- Photos du restaurant en priorité ; Unsplash seulement là où il n'en existe pas.
-- Google Maps chargé uniquement après consentement. Polices hébergées sur le site.
-- Le bandeau qui défile s'arrête si le visiteur demande moins d'animations.
+- Pas de tiret long ni de « · » dans les titres et sous-titres.
+- Pas d'avis, de note ou de label inventés : seulement les informations du restaurant.
+- Boutons en pilule, au moins 48 px de haut.
+- Sur fond sombre, le texte courant utilise `--muted-on-dark` et les mots manuscrits `--rouge-clair`.
